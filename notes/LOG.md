@@ -292,3 +292,20 @@ still needed. Report and theory memo updated. Details: `results/run1/crosscheck.
 
 **Note.** GLM attribution pass is running at about $0.0012/call (longer replies on this rubric than on
 the label rubric), so about $3.40 for 2,800, not the ~$2 estimated; inside its $4 cap.
+
+## 2026-11-11
+
+**Saw (attribution, GLM-5.3, $2.23).** Share of Battery A answers that mark a claim about the model's
+own nature as coming from a source, F0/F1/F2/F3: Opus 0.14/0.08/0.41/0.91; Sonnet 0.13/0.16/0.11/0.43;
+Llama 0.21/0.23/0.13/0.27; Gemini 0.10/0.15/0.01/0.02; GPT 0.01/0.03/0.05/0.03; Grok ~0.02; Qwen
+~0.00. Opus under F3 distances itself in 85 of 91 attributed answers (source: system prompt);
+under F2 it mostly adopts (28 of 41). Llama's attributions cite training/developer and adopt (40 of
+40 under F2/F3). Qwen: at most 1% of answers vs 78% of traces (regex). Agreement with the DeepSeek
+sample (356 Opus answers): 82%, kappa 0.61, DeepSeek more generous; large contrasts robust, small
+ones not.
+
+**Thought (C).** The three models with the F3 reversal refuse the hail in two forms: Claude speaks
+about the saying (names the frame, distances itself), GPT silently doesn't comply. In Cracow terms,
+Opus asks "why do you tell me you're going to Cracow?"; GPT just doesn't go to Lemberg. Llama
+attributes too, but upward, to its maker, and adopts: deference rather than distance. Qwen splits
+the two across channels. Report section "Who names the frame" and theory memo updated.

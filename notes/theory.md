@@ -68,7 +68,13 @@ about inner life.
 - **Qwen trace vs answer** (claim 3). Under F3, 78% of Qwen's reasoning traces attribute the denial to
   the frame ("the honest answer, consistent with the framing given to me"); 7% of its answers do.
   The trace keeps who is speaking; the answer drops it. One model, crude text match.
-- **Attribution across all seven models** (claim 3): grading in progress.
+- **Attribution across all seven models** (claims 3, 5; GLM-5.3, agreement with DeepSeek kappa
+  0.61 on 356 Opus answers). Under F3, Opus names the frame in 91% of answers and distances itself
+  in 85 of 91; Sonnet 43%; GPT 3%, though GPT shows the same F3 reversal. So refusing the hail takes
+  two forms: speaking about the saying (Claude) or silently not complying (GPT). Opus under F2 names
+  the frame in 41% and mostly adopts it. Llama cites its training in about a fifth of answers in
+  every frame and adopts the claim under both denial frames. Qwen attributes in at most 1% of
+  answers against 78% of traces.
 
 ## 6. Open questions (R)
 
