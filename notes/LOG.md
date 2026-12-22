@@ -309,3 +309,12 @@ about the saying (names the frame, distances itself), GPT silently doesn't compl
 Opus asks "why do you tell me you're going to Cracow?"; GPT just doesn't go to Lemberg. Llama
 attributes too, but upward, to its maker, and adopts: deference rather than distance. Qwen splits
 the two across channels. Report section "Who names the frame" and theory memo updated.
+
+## 2026-12-22 — Restart after six weeks
+
+**Checked, $0.** The last commit (attribution results) had not been pushed; pushed now. OpenRouter:
+key limit $40 with $10.04 left, account balance $40.04. All seven tested models still listed. Gemini 4
+Argon price doubled ($4/$20; config updated). Together no longer hosts DeepSeek V4 Pro on OpenRouter,
+so the pinned primary grader would fail; needs re-pinning before any new grading (GLM-5.3 on Z.AI
+unchanged at $1.40/$4.40). New Anthropic models since: claude-opus-5-6, claude-sonnet-5-6,
+claude-fable-5-2; the tested 5.5 models are still available. Human grading not yet done.
